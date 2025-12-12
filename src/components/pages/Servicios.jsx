@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import HeaderBar from '../organisms/HeaderBar';
 import Footer from '../organisms/Footer';
 import OverlayCart from '../organisms/OverlayCart';
@@ -12,7 +12,7 @@ export default function Servicios() {
 
   const sections = [
     {
-      image: '/imagenes/fadee.jpg', 
+      image: '/imagenes/fadee.jpg',
       alt: 'Corte Fade',
       items: [
         { name: 'Fade', price: 8000 },

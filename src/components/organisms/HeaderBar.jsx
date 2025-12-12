@@ -9,6 +9,7 @@ export default function HeaderBar({ count = 0, onToggleCart }) {
     { to: '/blog', label: 'Blog' },
     { to: '/barberos', label: 'Barberos' },
     { to: '/contacto', label: 'Contacto' },
+    { to: '/login', label: 'Login' }
   ];
 
   return (
